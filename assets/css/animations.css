@@ -1,0 +1,377 @@
+/* ==========================================
+   KEYFRAMES
+========================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(60px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+@keyframes slideLeft {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateX(-60px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateX(0);
+
+    }
+
+}
+
+@keyframes slideRight {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateX(60px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateX(0);
+
+    }
+
+}
+
+@keyframes zoomIn {
+
+    from {
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes float {
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+@keyframes pulse {
+
+    0%{
+
+        box-shadow:0 0 0 rgba(59,130,246,.2);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 40px rgba(59,130,246,.5);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 rgba(59,130,246,.2);
+
+    }
+
+}
+
+@keyframes blink {
+
+    50%{
+
+        opacity:0;
+
+    }
+
+}
+
+@keyframes rotate {
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero-content{
+
+    animation:slideLeft 1s ease;
+
+}
+
+.hero-image{
+
+    animation:slideRight 1s ease;
+
+}
+
+.hero-image img{
+
+    animation:
+
+        float 5s ease-in-out infinite,
+
+        pulse 4s ease infinite;
+
+}
+
+
+/* ==========================================
+   SECTION
+========================================== */
+
+section{
+
+    animation:fadeIn .8s ease;
+
+}
+
+.timeline-item{
+
+    animation:slideUp .8s ease;
+
+}
+
+.skill-card{
+
+    animation:zoomIn .8s ease;
+
+}
+
+.project-card{
+
+    animation:slideUp .8s ease;
+
+}
+
+.contact-grid div{
+
+    animation:zoomIn .8s ease;
+
+}
+
+
+.btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+
+        rgba(255,255,255,.15);
+
+    transition:.5s;
+
+}
+
+.btn:hover::before{
+
+    left:100%;
+
+}
+
+
+
+.nav-links a{
+
+    position:relative;
+
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-8px;
+
+    left:50%;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:.3s;
+
+    transform:translateX(-50%);
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+
+.skill-card,
+.project-card,
+.contact-grid div,
+.timeline-item{
+
+    will-change:transform;
+
+}
+
+.skill-card:hover{
+
+    transform:
+
+        translateY(-10px)
+
+        scale(1.03);
+
+}
+
+.project-card:hover{
+
+    transform:
+
+        translateY(-12px)
+
+        scale(1.02);
+
+}
+
+#typing-text::after{
+
+    content:"|";
+
+    margin-left:5px;
+
+    animation:blink .8s infinite;
+
+}
+
+.timeline-item::before{
+
+    animation:pulse 2s infinite;
+
+}
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(70px);
+
+    transition:1s;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+.loader{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    border:6px solid rgba(255,255,255,.2);
+
+    border-top:6px solid var(--primary);
+
+    animation:rotate 1s linear infinite;
+
+}

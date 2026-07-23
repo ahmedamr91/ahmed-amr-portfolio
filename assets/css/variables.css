@@ -1,0 +1,114 @@
+/* ================================
+   Google Font
+================================ */
+
+:root{
+
+    /* Colors */
+
+    --primary:#3b82f6;
+    --primary-dark:#2563eb;
+
+    --secondary:#22c55e;
+
+    --background:#0f172a;
+    --surface:#1e293b;
+    --surface-light:#334155;
+
+    --text:#f8fafc;
+    --text-light:#cbd5e1;
+    --text-muted:#94a3b8;
+
+    --border:#334155;
+
+    --danger:#ef4444;
+    --warning:#f59e0b;
+
+    /* Gradients */
+
+    --gradient-primary:
+    linear-gradient(
+        135deg,
+        #3b82f6,
+        #2563eb
+    );
+
+    --gradient-card:
+    linear-gradient(
+        145deg,
+        rgba(30,41,59,.95),
+        rgba(15,23,42,.95)
+    );
+
+    /* Typography */
+
+    --font-family:
+    "Poppins",
+    sans-serif;
+
+    --font-xs:.8rem;
+    --font-sm:.95rem;
+    --font-md:1rem;
+    --font-lg:1.25rem;
+    --font-xl:2rem;
+    --font-2xl:3rem;
+    --font-3xl:4rem;
+
+    /* Radius */
+
+    --radius-sm:8px;
+    --radius-md:15px;
+    --radius-lg:25px;
+    --radius-xl:40px;
+    --radius-circle:50%;
+
+    /* Shadow */
+
+    --shadow-sm:
+    0 2px 8px rgba(0,0,0,.15);
+
+    --shadow-md:
+    0 10px 25px rgba(0,0,0,.30);
+
+    --shadow-lg:
+    0 20px 45px rgba(0,0,0,.40);
+
+    --glow:
+    0 0 30px rgba(59,130,246,.45);
+
+    /* Transition */
+
+    --transition:
+    .3s ease;
+
+    /* Navbar */
+
+    --navbar-height:80px;
+
+    /* Container */
+
+    --container-width:1200px;
+
+}
+
+/* ==========================
+   Light Theme
+========================== */
+
+body.light{
+
+    --background:#f8fafc;
+
+    --surface:#ffffff;
+
+    --surface-light:#f1f5f9;
+
+    --text:#0f172a;
+
+    --text-light:#334155;
+
+    --text-muted:#64748b;
+
+    --border:#dbeafe;
+
+}
