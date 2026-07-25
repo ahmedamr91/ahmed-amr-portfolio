@@ -929,3 +929,329 @@ font-size:2rem;
     color:var(--text-light);
 
 }
+
+/* ===========================================
+   RESPONSIVE DESIGN
+=========================================== */
+
+/* Large tablets */
+
+@media (max-width:1200px){
+
+    .resume-container{
+
+        width:95%;
+
+        margin:40px auto;
+
+    }
+
+}
+
+/* Tablets */
+
+@media (max-width:992px){
+
+    .resume-container{
+
+        display:block;
+
+    }
+
+    .sidebar{
+
+        width:100%;
+
+        border-right:none;
+
+        border-bottom:1px solid var(--border);
+
+        padding:40px 30px;
+
+    }
+
+    .content{
+
+        width:100%;
+
+        padding:40px 30px;
+
+    }
+
+    .career-overview{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .certifications{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+    body{
+
+        padding:20px 10px;
+
+    }
+
+    .resume-container{
+
+        width:100%;
+
+        border-radius:18px;
+
+        overflow:hidden;
+
+    }
+
+    .sidebar{
+
+        padding:30px 20px;
+
+    }
+
+    .content{
+
+        padding:30px 20px;
+
+    }
+
+    .profile-image{
+
+        width:150px;
+
+        height:150px;
+
+    }
+
+    h1{
+
+        font-size:2rem;
+
+    }
+
+    .hero h2{
+
+        font-size:2rem;
+
+        line-height:1.2;
+
+    }
+
+    .hero p{
+
+        font-size:1rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .hero-buttons a,
+
+    .hero-buttons button{
+
+        width:100%;
+
+        justify-content:center;
+
+        display:flex;
+
+    }
+
+    .career-overview{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .certifications{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .skills{
+
+        gap:10px;
+
+    }
+
+    .skill{
+
+        font-size:.9rem;
+
+        padding:8px 12px;
+
+    }
+
+    .timeline-item{
+
+        margin-bottom:25px;
+
+    }
+
+    .project{
+
+        padding:20px;
+
+    }
+
+    .card{
+
+        padding:20px;
+
+    }
+
+}
+
+/* Small phones */
+
+@media (max-width:480px){
+
+    h1{
+
+        font-size:1.8rem;
+
+    }
+
+    .hero h2{
+
+        font-size:1.6rem;
+
+    }
+
+    .hero p{
+
+        font-size:.95rem;
+
+    }
+
+    .section-title{
+
+        font-size:1.5rem;
+
+    }
+
+    .overview-card{
+
+        padding:20px;
+
+    }
+
+    .overview-card h3{
+
+        font-size:1.6rem;
+
+    }
+
+    .stat-card{
+
+        padding:25px;
+
+    }
+
+    .stat-card h2{
+
+        font-size:2rem;
+
+    }
+
+    .project-header{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .resume-footer p{
+
+        display:flex;
+
+        flex-direction:column;
+
+        gap:10px;
+
+    }
+
+}
+
+/* ===========================================
+   PRINT
+=========================================== */
+
+@media print{
+
+    body{
+
+        background:white;
+
+        padding:0;
+
+    }
+
+    .hero-buttons{
+
+        display:none;
+
+    }
+
+    .resume-container{
+
+        width:100%;
+
+        margin:0;
+
+        border-radius:0;
+
+        box-shadow:none;
+
+    }
+
+    a{
+
+        text-decoration:none;
+
+        color:black;
+
+    }
+
+}
